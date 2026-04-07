@@ -4,7 +4,7 @@ from rest_framework import status
 from django.core.exceptions import ValidationError
 from usuarios.services import registrar_usuario
 from .serializers import RegistroSerializer
-
+//hola
 class RegistroUsuarioAPIView(APIView):
 
     def post(self, request):
